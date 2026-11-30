@@ -21,3 +21,5 @@
 | Interfaz y recompensas (ej. 6 y 7) | [`InterfazPuntuacion`](../Scripts/Ej6/InterfazPuntuacion.cs), [`GestorRecompensas`](../Scripts/Ej7/GestorRecompensas.cs), [`GeneradorEscudos`](../Scripts/Ej7/GeneradorEscudos.cs) |
 
 **Demo**
+
+<img width="894" height="559" alt="ej8" src="https://github.com/user-attachments/assets/78f26c7a-b6b1-4369-aaf1-e55351053fc3" />
