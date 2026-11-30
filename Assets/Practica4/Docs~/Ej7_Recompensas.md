@@ -17,3 +17,5 @@
 | [`PlayerMovement.cs`](../Scripts/Comun/PlayerMovement.cs) | Mueve el cubo. |
 
 **Demo**
+
+<img width="894" height="559" alt="ej7" src="https://github.com/user-attachments/assets/4f300c3e-8d97-4887-a1ff-3d19100b1771" />
