@@ -16,4 +16,4 @@
 
 **Demo**
 
-![Uploading ej6.gif…]()
+<img width="894" height="559" alt="ej6" src="https://github.com/user-attachments/assets/1fa6d6d0-3199-4777-a970-6a0f61930782" />
