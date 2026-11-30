@@ -6,6 +6,9 @@ public class ScoreManager : MonoBehaviour
 
     private int totalScore = 0;
 
+    // Avisa a la interfaz y a las recompensas cuando cambia la puntuación
+    public event System.Action<int> OnPuntuacionCambiada;
+
     private void Awake()
     {
         // Patrón Singleton para acceso global
@@ -21,6 +24,7 @@ public class ScoreManager : MonoBehaviour
     {
         totalScore += points;
         Debug.Log($"[PUNTUACIÓN] +{points} puntos | Total: {totalScore}");
+        OnPuntuacionCambiada?.Invoke(totalScore);
     }
 
     public int GetScore() => totalScore;

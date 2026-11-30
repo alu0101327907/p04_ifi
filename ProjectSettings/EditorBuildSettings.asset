@@ -20,5 +20,17 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Practica4/Scenes/Ej5_Recoleccion.unity
     guid: fb93c00bc22da2142b382f4daed134a0
+  - enabled: 1
+    path: Assets/Practica4/Scenes/Ej6_Interfaz.unity
+    guid: 8a775009735ea6e47943c4043350863d
+  - enabled: 1
+    path: Assets/Practica4/Scenes/Ej7_Recompensas.unity
+    guid: 5f31c88f2b8e92f469d0789174ef4ab4
+  - enabled: 1
+    path: Assets/Practica4/Scenes/Ej8_Prototipo.unity
+    guid: 6c4cb13607e4b0449801668ffa5add3d
+  - enabled: 1
+    path: Assets/Practica4/Scenes/Ej9_CuboFisico.unity
+    guid: 9b69548209c17ba4cbfd84a831f3652c
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
