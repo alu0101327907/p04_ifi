@@ -14,3 +14,5 @@
 | [`EscudoReceptor.cs`](../Scripts/Ej3/EscudoReceptor.cs) | Define el tipo de escudo y le añade física. |
 
 **Demo**
+
+<img width="894" height="559" alt="ej9" src="https://github.com/user-attachments/assets/14afe606-6042-479d-be7c-e5894bb889e2" />
