@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Practica4/Scenes/Ej1_Esferas.unity
+    guid: 14ccf7faee864e74985032265cd80dbf
+  - enabled: 1
+    path: Assets/Practica4/Scenes/Ej2_Humanoides.unity
+    guid: 92f586139d2e59b48b9405cc1fc7e771
+  - enabled: 1
+    path: Assets/Practica4/Scenes/Ej3_Escudos.unity
+    guid: ef86c8f06ab66274faaf67f0b42d0159
+  - enabled: 1
+    path: Assets/Practica4/Scenes/Ej4_Teletransporte.unity
+    guid: 93a7f30a6ad53f54e9953bc6b3722678
+  - enabled: 1
+    path: Assets/Practica4/Scenes/Ej5_Recoleccion.unity
+    guid: fb93c00bc22da2142b382f4daed134a0
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

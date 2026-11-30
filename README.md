@@ -1,13 +1,28 @@
-## Ejercicio 1
+# Práctica 4: eventos y colisiones
 
-<img width="1080" height="809" alt="ej1" src="https://github.com/user-attachments/assets/43bc5192-c42d-43db-b3a7-0ac9b42c3c8b" />
+Proyecto de Unity 6000.6.5f1 (URP e Input System). Un ejercicio por escena.
 
-## Ejercicio 3
+## Cómo abrirlo
 
-<img width="821" height="582" alt="ej3a" src="https://github.com/user-attachments/assets/97e2f17b-a5e4-4661-acf5-671052fa26d8" />
+1. Clona el repositorio.
+2. En Unity Hub: **Add project from disk** y elige la carpeta clonada.
+3. Abre una escena de `Assets/Practica4/Scenes` y pulsa **Play**.
 
-<img width="821" height="582" alt="ej3b" src="https://github.com/user-attachments/assets/1b1c1528-f03d-461c-a609-4fbc25d48624" />
+El cubo se mueve con **WASD o las flechas**.
 
-## Ejercicio 4
+## Ejercicios
 
-<img width="1437" height="798" alt="ej4" src="https://github.com/user-attachments/assets/9ca2e10e-3329-4a8a-9e95-1a44a0c9b318" />
+| Ejercicio | Escena | Documentación | Scripts |
+|---|---|---|---|
+| 1. Esferas | [`Ej1_Esferas`](Assets/Practica4/Scenes/Ej1_Esferas.unity) | [Ver](Assets/Practica4/Docs~/Ej1_Esferas.md) | [`Ej1_Ej2`](Assets/Practica4/Scripts/Ej1_Ej2) |
+| 2. Humanoides | [`Ej2_Humanoides`](Assets/Practica4/Scenes/Ej2_Humanoides.unity) | [Ver](Assets/Practica4/Docs~/Ej2_Humanoides.md) | [`Ej1_Ej2`](Assets/Practica4/Scripts/Ej1_Ej2) |
+| 3. Escudos | [`Ej3_Escudos`](Assets/Practica4/Scenes/Ej3_Escudos.unity) | [Ver](Assets/Practica4/Docs~/Ej3_Escudos.md) | [`Ej3`](Assets/Practica4/Scripts/Ej3) |
+| 4. Teletransporte | [`Ej4_Teletransporte`](Assets/Practica4/Scenes/Ej4_Teletransporte.unity) | [Ver](Assets/Practica4/Docs~/Ej4_Teletransporte.md) | [`Ej4`](Assets/Practica4/Scripts/Ej4) |
+| 5. Recolección | [`Ej5_Recoleccion`](Assets/Practica4/Scenes/Ej5_Recoleccion.unity) | [Ver](Assets/Practica4/Docs~/Ej5_Recoleccion.md) | [`Ej5`](Assets/Practica4/Scripts/Ej5) |
+| 6 a 9 | — | No implementados | — |
+
+[`PlayerMovement.cs`](Assets/Practica4/Scripts/Comun/PlayerMovement.cs) es común a todas las escenas.
+
+## Recursos de terceros
+
+Los modelos son de la Unity Asset Store y pertenecen a sus autores: *Mini Legion Footman PBR HP Polyart*, *Mini Legion Lich PBR HP Polyart* y el paquete de escudos (`Assets/Painted`).
