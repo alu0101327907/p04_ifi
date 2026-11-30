@@ -12,8 +12,6 @@
 | [`EsferaReactiva.cs`](../Scripts/Ej1_Ej2/EsferaReactiva.cs) | Movimiento de cada humanoide según su tipo. |
 | [`PlayerMovement.cs`](../Scripts/Comun/PlayerMovement.cs) | Mueve el cubo. |
 
-![Demostración](../Media~/ej2.gif)
+**Demo**
 
-| Inicio | Tras la colisión (en movimiento) |
-|---|---|
-| ![Inicio](../Media~/ej2_inicio.png) | ![Resultado](../Media~/ej2_resultado.png) |
+<img width="1056" height="516" alt="ej2" src="https://github.com/user-attachments/assets/4d0c637c-c5e9-481d-8c54-01e3d13b809b" />
