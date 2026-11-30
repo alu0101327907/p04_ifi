@@ -13,6 +13,8 @@
 | [`ScoreManager.cs`](../Scripts/Ej5/ScoreManager.cs) | Acumula la puntuación y la escribe en la consola. |
 | [`PlayerMovement.cs`](../Scripts/Comun/PlayerMovement.cs) | Mueve el cubo. |
 
+![Demostración](../Media~/ej5.gif)
+
 | Inicio | Tras recoger cuatro escudos |
 |---|---|
 | ![Inicio](../Media~/ej5_inicio.png) | ![Resultado](../Media~/ej5_resultado.png) |

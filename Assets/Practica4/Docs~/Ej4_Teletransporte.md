@@ -13,6 +13,8 @@
 | [`HumanoideTipo2.cs`](../Scripts/Ej4/HumanoideTipo2.cs) | Orienta al humanoide hacia el objetivo. |
 | [`PlayerMovement.cs`](../Scripts/Comun/PlayerMovement.cs) | Mueve el cubo. |
 
+![Demostración](../Media~/ej4.gif)
+
 | Inicio | Resultado |
 |---|---|
 | ![Inicio](../Media~/ej4_inicio.png) | ![Resultado](../Media~/ej4_resultado.png) |

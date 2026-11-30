@@ -12,6 +12,8 @@
 | [`EsferaReactiva.cs`](../Scripts/Ej1_Ej2/EsferaReactiva.cs) | Se suscribe al evento y se mueve según su tipo. |
 | [`PlayerMovement.cs`](../Scripts/Comun/PlayerMovement.cs) | Mueve el cubo. |
 
+![Demostración](../Media~/ej1.gif)
+
 | Inicio | Tras la colisión (en movimiento) |
 |---|---|
 | ![Inicio](../Media~/ej1_inicio.png) | ![Resultado](../Media~/ej1_resultado.png) |

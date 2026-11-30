@@ -13,6 +13,8 @@
 | [`EscudoReceptor.cs`](../Scripts/Ej3/EscudoReceptor.cs) | Define el tipo de escudo y le añade física. |
 | [`PlayerMovement.cs`](../Scripts/Comun/PlayerMovement.cs) | Mueve el cubo. |
 
+![Demostración](../Media~/ej3.gif)
+
 | Inicio | Resultado |
 |---|---|
 | ![Inicio](../Media~/ej3_inicio.png) | ![Resultado](../Media~/ej3_resultado.png) |
